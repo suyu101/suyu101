@@ -1,4 +1,4 @@
-<h1 align="center">hi, i'm suyesha 👋</h1>
+<h1 align="center">hi, i'm suyesha</h1>
 <p align="center"><i>cooking or cooked?</i></p>
 
 <br>
