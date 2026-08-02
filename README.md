@@ -26,7 +26,7 @@ Into AI/ML pipelines, backend systems, and making slow things fast.
 
 ### please go see my portfolio
 
-<p align="center"> <a href="https://your-portfolio-link.com"> <img src="https://img.shields.io/badge/MY%20PORTFOLIO-6C5CE7?style=for-the-badge&logoColor=white" /> </a> </p> <p align="center">
+<p align="center"> <a href="https://suyeshaiscool.vercel.app/"> <img src="https://img.shields.io/badge/MY%20PORTFOLIO-6C5CE7?style=for-the-badge&logoColor=white" /> </a> </p> <p align="center">
   <i>there is some good stuff</i></p> <br>
 
 <br>
